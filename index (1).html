@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f5ed"><meta name="description" content="12 ta tilni grammatika, lug‘at, o‘qish, yozish va testlar orqali o‘rganing.">
+  <title>LANGUAGE SCHOOL — Til o‘rganish platformasi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Language School bosh sahifa"><span class="brand-mark">L</span><span><b>language<span>school</span></b><small>LEARN WITH PURPOSE</small></span></a>
+      <div class="profile-mini"><div class="avatar">LS</div><div><b id="sideUser">O‘quvchi</b><small>Shaxsiy kabinet</small></div><span class="online-dot"></span></div>
+      <div class="nav-label">ASOSIY</div>
+      <nav class="main-nav">
+        <a href="#home" data-nav="home" class="nav-link active"><span>⌂</span> Bosh sahifa</a>
+        <a href="#courses" data-nav="courses" class="nav-link"><span>▤</span> Mening kurslarim</a>
+        <a href="#plan" data-nav="plan" class="nav-link"><span>▦</span> 30 kunlik reja</a>
+        <a href="#progress" data-nav="progress" class="nav-link"><span>◔</span> Natijalarim</a>
+      </nav>
+      <div class="nav-label nav-label-row">O‘RGANISH <button id="quickLanguage" class="tiny-select">EN ▾</button></div>
+      <nav class="main-nav">
+        <a href="#grammar" data-nav="grammar" class="nav-link"><span>✳</span> Grammatika</a>
+        <a href="#vocabulary" data-nav="vocabulary" class="nav-link"><span>▦</span> Lug‘at</a>
+        <a href="#reading" data-nav="reading" class="nav-link"><span>▤</span> Reading</a>
+        <a href="#writing" data-nav="writing" class="nav-link"><span>✎</span> Writing & Reviews</a>
+        <a href="#tests" data-nav="tests" class="nav-link"><span>◈</span> Test markazi</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="upgrade-mini"><span class="crown">✦</span><b>PRO bilan tezroq o‘rganing</b><p>Barcha 12 til va to‘liq kurslar.</p><a href="#subscription" class="upgrade-link">Tariflarni ko‘rish <span>→</span></a></div><button id="profileBtn" class="profile-button"><span class="avatar small">LS</span><span><b>Profil va sozlamalar</b><small>Hisob ma’lumotlari</small></span><span class="more">···</span></button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Menyuni ochish">☰</button><div class="breadcrumb"><span>LANGUAGE SCHOOL</span><i>/</i><b id="crumb">Bosh sahifa</b></div><div class="top-actions"><button class="streak-pill" title="Ketma-ket o‘qish kunlari">🔥 <b id="streakCount">0</b><small>kun</small></button><button class="top-avatar" id="topProfile">LS</button></div></header>
+      <div class="content" id="view"></div>
+      <footer class="footer"><span>© 2026 LANGUAGE SCHOOL</span><span>O‘rganish — har kuni kichik qadam.</span><a href="#subscription">Obuna va yordam</a></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop"><section class="modal" id="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose" aria-label="Yopish">×</button><div id="modalContent"></div></section></div>
+  <script src="js/data.js"></script><script src="js/extra-content.js"></script><script src="js/app.js"></script>
+</body>
+</html>
